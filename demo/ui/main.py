@@ -146,6 +146,8 @@ app.mount(
 if __name__ == "__main__":    
 
     import uvicorn
+import utils.transport
+import utils.session
     # Setup the connection details, these should be set in the environment
     host = os.environ.get("A2A_UI_HOST", "0.0.0.0")
     port = int(os.environ.get("A2A_UI_PORT", "12000"))
