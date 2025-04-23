@@ -11,6 +11,8 @@ from .in_memory_manager import InMemoryFakeAgentManager
 from .application_manager import ApplicationManager
 from .adk_host_manager import ADKHostManager, get_message_id
 from service.types import (
+import utils.transport
+import utils.session
     Conversation,
     Event,
     CreateConversationResponse,
